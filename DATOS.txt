@@ -1,3 +1,4 @@
 Nombre: Herlan Herrera
 Materia: Actualizacion Tecnologica Paralelo A
 Carrera: Ingenieria Informatica
+Semestre: II/2026
