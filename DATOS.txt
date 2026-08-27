@@ -4,3 +4,4 @@ Carrera: Ingenieria Informatica
 Semestre: II/2026
 Mencion: Desarrollo de Software
 Ciudad: Oruro
+Semestre: Quinto
